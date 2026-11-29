@@ -1,21 +1,19 @@
 package com.awt.mimo.patches
 
 import app.morphe.patcher.Fingerprint
+import app.morphe.patcher.filters.methodCall
 
 /**
- * Targets the Mimo method that calls:
+ * Targets any method containing a call to:
+ *   Landroid/content/pm/PackageManager;->getPackageInfo(...)
  *
- *   invoke-virtual {pm, name, flags}, Landroid/content/pm/PackageManager;
- *       ->getPackageInfo(Ljava/lang/String;I)Landroid/content/pm/PackageInfo;
- *
- * The `strings` anchor narrows the search to methods that reference the
- * package name "com.getmimo" — Mimo's signature/license checkers always do.
- *
- * If the fingerprint stops matching after an app update, inspect the APK
- * and refine with `definingClass` + `name` + `parameters`.
+ * Uses instruction-level filtering so it works even when Mimo obfuscates
+ * the caller's class/method name or strips string literals.
  */
 internal object SignatureCheckFingerprint : Fingerprint(
-    returnType = "Z",
-    parameters = emptyList(),
-    strings = listOf("com.getmimo"),
+    filters = listOf(
+        methodCall(
+            smali = "Landroid/content/pm/PackageManager;->getPackageInfo(Ljava/lang/String;I)Landroid/content/pm/PackageInfo;"
+        ),
+    ),
 )
