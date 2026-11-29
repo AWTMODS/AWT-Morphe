@@ -1,6 +1,7 @@
 package com.awt.mimo.patches
 
 import app.morphe.patcher.patch.patch
+import app.morphe.patcher.extensions.InstructionExtensions.replaceInstruction  // Key import
 import com.android.tools.smali.dexlib2.Opcode
 import com.android.tools.smali.dexlib2.builder.MutableMethodImplementation
 import com.android.tools.smali.dexlib2.builder.instruction.BuilderInstruction35c
@@ -28,17 +29,11 @@ val mimoSignatureSpoofPatch = patch(
     }
 }
 
-/**
- * Replaces every
- *   invoke-virtual {pm, name, flags}, Landroid/content/pm/PackageManager;->getPackageInfo(...)
- * with
- *   invoke-static {pm, name, flags}, L…SignatureSpoof;->getPackageInfo(...)
- * preserving the original registers exactly (verifier-safe).
- */
 private fun replaceGetPackageInfoInvoke(method: Method) {
     val impl = method.implementation as? MutableMethodImplementation
         ?: error("Method has no implementation: ${method.definingClass}->${method.name}")
 
+    // Traverse in reverse order to avoid index issues after replacement
     for (i in impl.instructions.indices.reversed()) {
         val insn = impl.instructions[i]
         if (insn.opcode != Opcode.INVOKE_VIRTUAL) continue
@@ -49,19 +44,23 @@ private fun replaceGetPackageInfoInvoke(method: Method) {
         if (ref.definingClass != "Landroid/content/pm/PackageManager;") continue
         if (ref.name != "getPackageInfo") continue
 
-        impl.instructions[i] = BuilderInstruction35c(
-            Opcode.INVOKE_STATIC,
-            old.registerCount,
-            old.registerC,
-            old.registerD,
-            old.registerE,
-            old.registerF,
-            old.registerG,
-            ImmutableMethodReference(
-                "Lapp/morphe/extension/signature/SignatureSpoof;",
-                ref.name,
-                ref.parameterTypes,
-                ref.returnType,
+        // Use replaceInstruction instead of direct assignment
+        impl.replaceInstruction(
+            i,
+            BuilderInstruction35c(
+                Opcode.INVOKE_STATIC,
+                old.registerCount,
+                old.registerC,
+                old.registerD,
+                old.registerE,
+                old.registerF,
+                old.registerG,
+                ImmutableMethodReference(
+                    "Lapp/morphe/extension/signature/SignatureSpoof;",
+                    ref.name,
+                    ref.parameterTypes,
+                    ref.returnType,
+                ),
             ),
         )
     }
