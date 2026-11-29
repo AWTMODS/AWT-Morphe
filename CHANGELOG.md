@@ -1,3 +1,10 @@
+## [1.2.0-dev.4](https://github.com/AWTMODS/AWT-Morphe/compare/v1.2.0-dev.3...v1.2.0-dev.4) (2026-11-29)
+
+### 🐛 Bug Fixes
+
+* **mimo:** fix SignatureCheckFingerprint import ([374ffc8](https://github.com/AWTMODS/AWT-Morphe/commit/374ffc8af8cca71e3148b85048768b0c5bfb2ae4))
+* **mimo:** update patches ([464e1d0](https://github.com/AWTMODS/AWT-Morphe/commit/464e1d0f4366145fc705ece5b0ecb7251ed45fc1))
+
 ## [1.2.0-dev.3](https://github.com/AWTMODS/AWT-Morphe/compare/v1.2.0-dev.2...v1.2.0-dev.3) (2026-11-27)
 
 ### ✨ New Features
