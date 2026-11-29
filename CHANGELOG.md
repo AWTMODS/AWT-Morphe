@@ -1,3 +1,9 @@
+## [1.2.0-dev.6](https://github.com/AWTMODS/AWT-Morphe/compare/v1.2.0-dev.5...v1.2.0-dev.6) (2026-11-29)
+
+### 🚀 Updated App Support
+
+* **regain:** add support for Regain 76.3.2156 ([69ed521](https://github.com/AWTMODS/AWT-Morphe/commit/69ed52189ce43313a081227ee5cdadd09fa44773))
+
 ## [1.2.0-dev.5](https://github.com/AWTMODS/AWT-Morphe/compare/v1.2.0-dev.4...v1.2.0-dev.5) (2026-11-29)
 
 ### 🐛 Bug Fixes
