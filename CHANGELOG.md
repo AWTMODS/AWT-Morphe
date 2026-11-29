@@ -1,3 +1,9 @@
+## [1.2.0-dev.5](https://github.com/AWTMODS/AWT-Morphe/compare/v1.2.0-dev.4...v1.2.0-dev.5) (2026-11-29)
+
+### 🐛 Bug Fixes
+
+* **mimo:** update MimoSignatureSpoofPatch ([06850d1](https://github.com/AWTMODS/AWT-Morphe/commit/06850d164a2293dc59b98d1b5592e0954f25b140))
+
 ## [1.2.0-dev.4](https://github.com/AWTMODS/AWT-Morphe/compare/v1.2.0-dev.3...v1.2.0-dev.4) (2026-11-29)
 
 ### 🐛 Bug Fixes
