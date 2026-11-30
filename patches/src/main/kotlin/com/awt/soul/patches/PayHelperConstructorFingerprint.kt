@@ -15,6 +15,7 @@ internal object PayHelperConstructorFingerprint : Fingerprint(
     parameters = listOf(
         "Landroid/content/Context;",
         "Z",
-        "Lcom/mycompany/app/help/PayHelper$PayListener;",
+        // FIX: Escape the $ symbol so Kotlin treats it as a literal character
+        "Lcom/mycompany/app/help/PayHelper\$PayListener;",
     ),
 )
