@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.3.0-dev.2** (`dev`) · **10 patches** across **3 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.3.0-dev.3** (`dev`) · **11 patches** across **4 apps** · back to [README](README.md)
 
 ---
 
@@ -12,6 +12,16 @@
 |---|---|
 | **Force premium subscription tier** | Overwrites the SubscriptionTier parameter with the premium enum constant in the Mimo IAP-model constructor. |
 | **Signature spoof** | Redirects PackageManager.getPackageInfo(...) through the universal SignatureSpoof helper so the original release signing certificate is returned, bypassing license/signature checks. REQUIRES the universal 'Signature spoof' patch to be enabled as well. |
+
+---
+
+## Motion Ninja (com.accarunit.motionvideoeditor)
+
+**Supported versions:** `4.1.8`
+
+| Patch | Details |
+|---|---|
+| **Unlock Premium** | Forces isPro(), isProAvailable(), and the main license check to return true. |
 
 ---
 

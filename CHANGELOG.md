@@ -1,3 +1,9 @@
+## [1.3.0-dev.3](https://github.com/AWTMODS/AWT-Morphe/compare/v1.3.0-dev.2...v1.3.0-dev.3) (2026-11-30)
+
+### ✨ New Features
+
+* **motionninja:** add Motion Ninja support ([59e4f8d](https://github.com/AWTMODS/AWT-Morphe/commit/59e4f8da85b7ceffed7434c1d73b500881b0b1a6))
+
 ## [1.3.0-dev.2](https://github.com/AWTMODS/AWT-Morphe/compare/v1.3.0-dev.1...v1.3.0-dev.2) (2026-11-30)
 
 ### 🐛 Bug Fixes

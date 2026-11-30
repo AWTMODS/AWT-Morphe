@@ -19,14 +19,15 @@ Click the button below, or manually add this repo url to Morphe Manager: https:/
 ## 🩹 Patches list
 
 <!-- PATCHES_START -->
-> **[v1.3.0-dev.2](https://github.com/AWTMODS/AWT-Morphe/releases/tag/v1.3.0-dev.2)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`dev`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**10 patches** across **3 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
+> **[v1.3.0-dev.3](https://github.com/AWTMODS/AWT-Morphe/releases/tag/v1.3.0-dev.3)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`dev`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**11 patches** across **4 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
 
 | # | App | Patches | Version | Package |
 |---|---|---|---|---|
 | 1 | [**Mimo**](PATCHES.md#mimo-comgetmimo) | 2 | `9.39` | [`com.getmimo`](https://play.google.com/store/apps/details?id=com.getmimo) |
-| 2 | [**Regain**](PATCHES.md#regain-airegainapp) | 2 | `76.3.2156`, `76.2.2151`, `76.1.2139` | [`ai.regainapp`](https://play.google.com/store/apps/details?id=ai.regainapp) |
-| 3 | [**Soul Browser**](PATCHES.md#soul-browser-commycompanyappsoulbrowser) | 1 | `1.4.86` | [`com.mycompany.app.soulbrowser`](https://play.google.com/store/apps/details?id=com.mycompany.app.soulbrowser) |
-| 4 | [**Universal**](PATCHES.md#universal) | 5 | — | — |
+| 2 | [**Motion Ninja**](PATCHES.md#motion-ninja-comaccarunitmotionvideoeditor) | 1 | `4.1.8` | [`com.accarunit.motionvideoeditor`](https://play.google.com/store/apps/details?id=com.accarunit.motionvideoeditor) |
+| 3 | [**Regain**](PATCHES.md#regain-airegainapp) | 2 | `76.3.2156`, `76.2.2151`, `76.1.2139` | [`ai.regainapp`](https://play.google.com/store/apps/details?id=ai.regainapp) |
+| 4 | [**Soul Browser**](PATCHES.md#soul-browser-commycompanyappsoulbrowser) | 1 | `1.4.86` | [`com.mycompany.app.soulbrowser`](https://play.google.com/store/apps/details?id=com.mycompany.app.soulbrowser) |
+| 5 | [**Universal**](PATCHES.md#universal) | 5 | — | — |
 <!-- PATCHES_END -->
 
 ### 🛠️ Building locally
