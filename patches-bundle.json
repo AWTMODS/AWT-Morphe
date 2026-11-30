@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-11-29T15:01:01",
-  "description": "## [1.2.0-dev.6](https://github.com/AWTMODS/AWT-Morphe/compare/v1.2.0-dev.5...v1.2.0-dev.6) (2026-11-29)\n\n### 🚀 Updated App Support\n\n* **regain:** add support for Regain 76.3.2156 ([69ed521](https://github.com/AWTMODS/AWT-Morphe/commit/69ed52189ce43313a081227ee5cdadd09fa44773))",
-  "download_url": "https://github.com/AWTMODS/AWT-Morphe/releases/download/v1.2.0-dev.6/patches-1.2.0-dev.6.mpp",
+  "created_at": "2026-11-30T13:29:13",
+  "description": "## [1.2.0-dev.7](https://github.com/AWTMODS/AWT-Morphe/compare/v1.2.0-dev.6...v1.2.0-dev.7) (2026-11-30)\n\n### ✨ New Features\n\n* **soul:** add Soul Browser support ([f374556](https://github.com/AWTMODS/AWT-Morphe/commit/f374556d484653e1cee810b9e9045f83640fbc92))\n\n### 🐛 Bug Fixes\n\n* **soul:** fix PayHelperConstructorFingerprint ([f9c7991](https://github.com/AWTMODS/AWT-Morphe/commit/f9c79916cf81ff552b94bf0abc424528af1c3589))",
+  "download_url": "https://github.com/AWTMODS/AWT-Morphe/releases/download/v1.2.0-dev.7/patches-1.2.0-dev.7.mpp",
   "signature_download_url": "",
-  "version": "1.2.0-dev.6"
+  "version": "1.2.0-dev.7"
 }
