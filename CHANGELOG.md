@@ -1,3 +1,9 @@
+## [1.3.0-dev.2](https://github.com/AWTMODS/AWT-Morphe/compare/v1.3.0-dev.1...v1.3.0-dev.2) (2026-11-30)
+
+### 🐛 Bug Fixes
+
+* **soul:** update Soul Browser patches ([a25223a](https://github.com/AWTMODS/AWT-Morphe/commit/a25223ab040929c0fa046bf739c34f654b7ba9a3))
+
 ## [1.3.0-dev.1](https://github.com/AWTMODS/AWT-Morphe/compare/v1.2.0...v1.3.0-dev.1) (2026-11-30)
 
 ### ✨ New Features
