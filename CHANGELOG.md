@@ -1,3 +1,13 @@
+## [1.2.0-dev.7](https://github.com/AWTMODS/AWT-Morphe/compare/v1.2.0-dev.6...v1.2.0-dev.7) (2026-11-30)
+
+### ✨ New Features
+
+* **soul:** add Soul Browser support ([f374556](https://github.com/AWTMODS/AWT-Morphe/commit/f374556d484653e1cee810b9e9045f83640fbc92))
+
+### 🐛 Bug Fixes
+
+* **soul:** fix PayHelperConstructorFingerprint ([f9c7991](https://github.com/AWTMODS/AWT-Morphe/commit/f9c79916cf81ff552b94bf0abc424528af1c3589))
+
 ## [1.2.0-dev.6](https://github.com/AWTMODS/AWT-Morphe/compare/v1.2.0-dev.5...v1.2.0-dev.6) (2026-11-29)
 
 ### 🚀 Updated App Support

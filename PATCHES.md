@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.2.0-dev.6** (`dev`) · **9 patches** across **2 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.2.0-dev.7** (`dev`) · **10 patches** across **3 apps** · back to [README](README.md)
 
 ---
 
@@ -23,6 +23,16 @@
 |---|---|
 | **MicroG-RE support** | Routes Regain Google ID Credential Manager, supported GMS service actions, and Firebase C2DM names to MicroG-RE; configures Regain package/signature metadata. |
 | **Pro user unlock** | Always returns true for isProUser() to enable Pro features during testing. |
+
+---
+
+## Soul Browser (com.mycompany.app.soulbrowser)
+
+**Supported versions:** `1.4.86`
+
+| Patch | Details |
+|---|---|
+| **Unlock Premium** | Forces the PayHelper initialization to state 2 (Premium/Unlocked). |
 
 ---
 
