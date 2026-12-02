@@ -6,9 +6,10 @@ import app.morphe.patcher.patch.patch
 import com.android.tools.smali.dexlib2.Opcode
 import com.android.tools.smali.dexlib2.builder.MutableMethodImplementation
 import com.android.tools.smali.dexlib2.builder.instruction.BuilderInstruction35c
-import com.android.tools.smali.dexlib2.iface.Method
 import com.android.tools.smali.dexlib2.iface.reference.MethodReference
 import com.awt.adguard.patches.Constants.COMPATIBILITY_ADGUARD
+// IMPORTANT: Import MutableMethod from Morphe
+import app.morphe.patcher.extensions.MutableMethod
 
 @Suppress("unused")
 val adGuardLicenseSpoofPatch = patch(
@@ -51,16 +52,16 @@ val adGuardLicenseSpoofPatch = patch(
     }
 }
 
-private fun nopLogCalls(method: Method) {
-    // Cast to MutableMethodImplementation to get indexed access
+// FIX: Change parameter type to Morphe's MutableMethod
+private fun nopLogCalls(method: MutableMethod) {
     val impl = method.implementation as? MutableMethodImplementation ?: return
     
-    // Reverse loop to safely modify the list while iterating
     for (i in impl.instructions.indices.reversed()) {
         val insn = impl.instructions[i]
         if (insn.opcode == Opcode.INVOKE_STATIC) {
             val ref = (insn as? BuilderInstruction35c)?.reference as? MethodReference
             if (ref?.definingClass == "Landroid/util/Log;") {
+                // Now this works because method is MutableMethod
                 method.replaceInstruction(i, "nop")
             }
         }
