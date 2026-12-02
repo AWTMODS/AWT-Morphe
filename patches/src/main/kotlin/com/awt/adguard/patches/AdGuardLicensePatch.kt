@@ -1,10 +1,10 @@
 package com.awt.adguard.patches
 
 import app.morphe.patcher.extensions.InstructionExtensions.addInstructions
-import app.morphe.patcher.extensions.InstructionExtensions.instructions
 import app.morphe.patcher.extensions.InstructionExtensions.replaceInstruction
 import app.morphe.patcher.patch.patch
 import com.android.tools.smali.dexlib2.Opcode
+import com.android.tools.smali.dexlib2.builder.MutableMethodImplementation
 import com.android.tools.smali.dexlib2.builder.instruction.BuilderInstruction35c
 import com.android.tools.smali.dexlib2.iface.Method
 import com.android.tools.smali.dexlib2.iface.reference.MethodReference
@@ -52,9 +52,12 @@ val adGuardLicenseSpoofPatch = patch(
 }
 
 private fun nopLogCalls(method: Method) {
-    // Fix: use method.instructions from the extension, not impl.instructions
-    for (i in method.instructions.indices.reversed()) {
-        val insn = method.instructions[i]
+    // Cast to MutableMethodImplementation to get indexed access
+    val impl = method.implementation as? MutableMethodImplementation ?: return
+    
+    // Reverse loop to safely modify the list while iterating
+    for (i in impl.instructions.indices.reversed()) {
+        val insn = impl.instructions[i]
         if (insn.opcode == Opcode.INVOKE_STATIC) {
             val ref = (insn as? BuilderInstruction35c)?.reference as? MethodReference
             if (ref?.definingClass == "Landroid/util/Log;") {
