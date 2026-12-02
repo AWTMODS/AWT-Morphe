@@ -9,8 +9,11 @@ import com.android.tools.smali.dexlib2.builder.instruction.BuilderInstruction35c
 import com.android.tools.smali.dexlib2.iface.reference.MethodReference
 import com.awt.adguard.patches.Constants.COMPATIBILITY_ADGUARD
 // IMPORTANT: Import MutableMethod from Morphe
-import app.morphe.patcher.extensions.MutableMethod
+// ❌ Old path (may not exist in your version)
+// import app.morphe.patcher.extensions.MutableMethod
 
+// ✅ Correct path
+import app.morphe.patcher.util.proxy.mutableTypes.MutableMethod
 @Suppress("unused")
 val adGuardLicenseSpoofPatch = patch(
     name = "Spoof Premium License",
@@ -53,9 +56,8 @@ val adGuardLicenseSpoofPatch = patch(
 }
 
 // FIX: Change parameter type to Morphe's MutableMethod
-private fun nopLogCalls(method: MutableMethod) {
-    val impl = method.implementation as? MutableMethodImplementation ?: return
-    
+private fun nopLogCalls(method: app.morphe.patcher.util.proxy.mutableTypes.MutableMethod) {
+    val impl = method.implementation ?: return
     for (i in impl.instructions.indices.reversed()) {
         val insn = impl.instructions[i]
         if (insn.opcode == Opcode.INVOKE_STATIC) {
