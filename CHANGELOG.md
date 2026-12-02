@@ -1,3 +1,16 @@
+## [1.3.0-dev.4](https://github.com/AWTMODS/AWT-Morphe/compare/v1.3.0-dev.3...v1.3.0-dev.4) (2026-12-02)
+
+### ✨ New Features
+
+* **adguard:** add AdGuard support ([e9656f0](https://github.com/AWTMODS/AWT-Morphe/commit/e9656f0c4d417b08c5833038a67ad1f0b6b5cdea))
+
+### 🐛 Bug Fixes
+
+* **adguard:** fix compilation errors ([df5e6a7](https://github.com/AWTMODS/AWT-Morphe/commit/df5e6a7b9bc3282900b4362ff987a0bff4338bc9))
+* **adguard:** fix instructions indexing in AdGuardLicensePatch ([b457f86](https://github.com/AWTMODS/AWT-Morphe/commit/b457f86db35f71f727a2618d8c48df5e630689dd))
+* **adguard:** fix MutableMethod receiver in AdGuardLicensePatch ([ccf75d4](https://github.com/AWTMODS/AWT-Morphe/commit/ccf75d4015ddd7315b436cbc600c5eb1f40b1a61))
+* **adguard:** update AdGuardLicensePatch ([9b3151b](https://github.com/AWTMODS/AWT-Morphe/commit/9b3151bc630e784fb127535d1a833f8865717db6))
+
 ## [1.3.0-dev.3](https://github.com/AWTMODS/AWT-Morphe/compare/v1.3.0-dev.2...v1.3.0-dev.3) (2026-11-30)
 
 ### ✨ New Features

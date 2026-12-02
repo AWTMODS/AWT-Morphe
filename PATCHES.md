@@ -1,6 +1,16 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.3.0-dev.3** (`dev`) · **11 patches** across **4 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.3.0-dev.4** (`dev`) · **12 patches** across **5 apps** · back to [README](README.md)
+
+---
+
+## AdGuard VPN (com.adguard.android)
+
+**Supported versions:** `4.16.1`
+
+| Patch | Details |
+|---|---|
+| **Spoof Premium License** | Forces AdGuard to use a fake paid license and nops anti-tamper logs. |
 
 ---
 
