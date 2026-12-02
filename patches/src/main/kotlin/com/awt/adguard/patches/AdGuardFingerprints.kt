@@ -1,8 +1,9 @@
-
 package com.awt.adguard.patches
 
 import app.morphe.patcher.Fingerprint
-import app.morphe.patcher.filters.methodCall
+import com.android.tools.smali.dexlib2.Opcode
+import com.android.tools.smali.dexlib2.iface.instruction.ReferenceInstruction
+import com.android.tools.smali.dexlib2.iface.reference.MethodReference
 
 internal object XbMethodFingerprint : Fingerprint(
     definingClass = Constants.TARGET_CLASS,
@@ -39,21 +40,21 @@ internal object N6MethodFingerprint : Fingerprint(
     parameters = emptyList()
 )
 
-// Fingerprints for the Log removals
+// Helper for Log removal matching
+private fun isLogCall(insn: com.android.tools.smali.dexlib2.iface.instruction.Instruction, methodName: String): Boolean {
+    if (insn.opcode != Opcode.INVOKE_STATIC) return false
+    val ref = (insn as? ReferenceInstruction)?.reference as? MethodReference ?: return false
+    return ref.definingClass == "Landroid/util/Log;" && ref.name == methodName
+}
+
 internal object LogDebugFingerprint : Fingerprint(
-    filters = listOf(
-        methodCall(smali = "Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I")
-    )
+    custom = { method, _ -> method.implementation?.instructions?.any { isLogCall(it, "d") } == true }
 )
 
 internal object LogWarn1Fingerprint : Fingerprint(
-    filters = listOf(
-        methodCall(smali = "Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/Throwable;)I")
-    )
+    custom = { method, _ -> method.implementation?.instructions?.any { isLogCall(it, "w") } == true }
 )
 
 internal object LogInfoFingerprint : Fingerprint(
-    filters = listOf(
-        methodCall(smali = "Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I")
-    )
+    custom = { method, _ -> method.implementation?.instructions?.any { isLogCall(it, "i") } == true }
 )
