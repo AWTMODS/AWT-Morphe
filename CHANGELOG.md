@@ -1,3 +1,9 @@
+## [1.3.0-dev.5](https://github.com/AWTMODS/AWT-Morphe/compare/v1.3.0-dev.4...v1.3.0-dev.5) (2026-12-03)
+
+### ✨ New Features
+
+* **powerdirector:** add PowerDirector support ([be76031](https://github.com/AWTMODS/AWT-Morphe/commit/be7603111586e30338a86c47c525d8440ac16641))
+
 ## [1.3.0-dev.4](https://github.com/AWTMODS/AWT-Morphe/compare/v1.3.0-dev.3...v1.3.0-dev.4) (2026-12-02)
 
 ### ✨ New Features

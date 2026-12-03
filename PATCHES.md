@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.3.0-dev.4** (`dev`) · **12 patches** across **5 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.3.0-dev.5** (`dev`) · **13 patches** across **6 apps** · back to [README](README.md)
 
 ---
 
@@ -32,6 +32,16 @@
 | Patch | Details |
 |---|---|
 | **Unlock Premium** | Forces isPro(), isProAvailable(), and the main license check to return true. |
+
+---
+
+## PowerDirector (com.cyberlink.powerdirector.DRA140225_01)
+
+**Supported versions:** `16.8.2`
+
+| Patch | Details |
+|---|---|
+| **Unlock Premium** | Forces the premium check (v) to return true. |
 
 ---
 
