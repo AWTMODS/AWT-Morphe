@@ -4,6 +4,12 @@
 
 * **regain:** add support for Regain 77.1.2172 ([6487522](https://github.com/AWTMODS/AWT-Morphe/commit/6487522ab344b62b9a9e129dac7fa2a32e320989))
 
+## [1.3.0-dev.7](https://github.com/AWTMODS/AWT-Morphe/compare/v1.3.0-dev.6...v1.3.0-dev.7) (2026-12-06)
+
+### 🚀 Updated App Support
+
+* **regain:** add support for Regain 77.1.2172 ([6487522](https://github.com/AWTMODS/AWT-Morphe/commit/6487522ab344b62b9a9e129dac7fa2a32e320989))
+
 ## [1.3.0-dev.6](https://github.com/AWTMODS/AWT-Morphe/compare/v1.3.0-dev.5...v1.3.0-dev.6) (2026-12-06)
 
 ### ✨ New Features
