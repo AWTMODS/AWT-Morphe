@@ -16,27 +16,26 @@ internal data class JsReplacement(
  * Applies literal replacements to a JavaScript file inside the APK.
  */
 internal fun patchJsAsset(path: String, replacements: List<JsReplacement>) {
-    // Use the Morphe DSL block syntax
-    resourceFile(path, copy = false) { file ->
-        require(file.isFile) { "Asset not found in APK: $path" }
+    // ✅ resourceFile returns File directly; no curly braces needed
+    val file: File = resourceFile(path, copy = false)
+    require(file.isFile) { "Asset not found in APK: $path" }
 
-        val original = file.readText()
-        var patched = original
+    val original = file.readText()
+    var patched = original
 
-        replacements.forEach { replacement ->
-            val count = patched.countOccurrences(replacement.from)
-            check(count == replacement.expectedCount) {
-                "Expected ${replacement.expectedCount} occurrence(s) in $path but found $count for:\n" +
-                    "${replacement.from}\n" +
-                    "The bundle does not look like Obsidian 1.15.1, refusing to produce a broken APK."
-            }
-            patched = patched.replace(replacement.from, replacement.to)
+    replacements.forEach { replacement ->
+        val count = patched.countOccurrences(replacement.from)
+        check(count == replacement.expectedCount) {
+            "Expected ${replacement.expectedCount} occurrence(s) in $path but found $count for:\n" +
+                "${replacement.from}\n" +
+                "The bundle does not look like Obsidian 1.15.1, refusing to produce a broken APK."
         }
-
-        check(patched != original) { "No replacement was applied to $path" }
-
-        file.writeText(patched)
+        patched = patched.replace(replacement.from, replacement.to)
     }
+
+    check(patched != original) { "No replacement was applied to $path" }
+
+    file.writeText(patched)
 }
 
 private fun String.countOccurrences(needle: String): Int {
