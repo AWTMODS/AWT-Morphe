@@ -16,6 +16,10 @@ Click the button below, or manually add this repo url to Morphe Manager: https:/
   <img src=".github/assets/add-to-morphe.svg" alt="Add to Morphe" height="48">
 </a>
 
+### 💬 Telegram
+
+Join our Telegram channel for updates: [t.me/awtpatches](https://t.me/awtpatches)
+
 ## 🩹 Patches list
 
 <!-- PATCHES_START -->
