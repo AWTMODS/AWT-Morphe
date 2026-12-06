@@ -23,7 +23,7 @@ Join our Telegram channel for updates: [t.me/awtpatches](https://t.me/awtpatches
 ## 🩹 Patches list
 
 <!-- PATCHES_START -->
-> **[v1.3.0-dev.6](https://github.com/AWTMODS/AWT-Morphe/releases/tag/v1.3.0-dev.6)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`dev`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**18 patches** across **8 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
+> **[v1.3.0-dev.7](https://github.com/AWTMODS/AWT-Morphe/releases/tag/v1.3.0-dev.7)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`dev`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**18 patches** across **8 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
 
 | # | App | Patches | Version | Package |
 |---|---|---|---|---|
@@ -33,7 +33,7 @@ Join our Telegram channel for updates: [t.me/awtpatches](https://t.me/awtpatches
 | 4 | [**Motion Ninja**](PATCHES.md#motion-ninja-comaccarunitmotionvideoeditor) | 1 | `4.1.8` | [`com.accarunit.motionvideoeditor`](https://play.google.com/store/apps/details?id=com.accarunit.motionvideoeditor) |
 | 5 | [**Obsidian**](PATCHES.md#obsidian-mdobsidian) | 3 | `1.15.1` | [`md.obsidian`](https://play.google.com/store/apps/details?id=md.obsidian) |
 | 6 | [**PowerDirector**](PATCHES.md#powerdirector-comcyberlinkpowerdirectordra140225_01) | 1 | `16.8.2` | [`com.cyberlink.powerdirector.DRA140225_01`](https://play.google.com/store/apps/details?id=com.cyberlink.powerdirector.DRA140225_01) |
-| 7 | [**Regain**](PATCHES.md#regain-airegainapp) | 2 | `76.3.2156`, `76.2.2151`, `76.1.2139` | [`ai.regainapp`](https://play.google.com/store/apps/details?id=ai.regainapp) |
+| 7 | [**Regain**](PATCHES.md#regain-airegainapp) | 2 | `77.1.2172`, `76.3.2156`, `76.2.2151`, `76.1.2139` | [`ai.regainapp`](https://play.google.com/store/apps/details?id=ai.regainapp) |
 | 8 | [**Soul Browser**](PATCHES.md#soul-browser-commycompanyappsoulbrowser) | 1 | `1.4.86` | [`com.mycompany.app.soulbrowser`](https://play.google.com/store/apps/details?id=com.mycompany.app.soulbrowser) |
 | 9 | [**Universal**](PATCHES.md#universal) | 5 | — | — |
 <!-- PATCHES_END -->

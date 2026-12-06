@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.3.0-dev.6** (`dev`) · **18 patches** across **8 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.3.0-dev.7** (`dev`) · **18 patches** across **8 apps** · back to [README](README.md)
 
 ---
 
@@ -70,7 +70,7 @@
 
 ## Regain (ai.regainapp)
 
-**Supported versions:** `76.3.2156` `76.2.2151` `76.1.2139`
+**Supported versions:** `77.1.2172` `76.3.2156` `76.2.2151` `76.1.2139`
 
 | Patch | Details |
 |---|---|
