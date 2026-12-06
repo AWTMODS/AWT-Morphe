@@ -1,3 +1,15 @@
+## [1.3.0-dev.6](https://github.com/AWTMODS/AWT-Morphe/compare/v1.3.0-dev.5...v1.3.0-dev.6) (2026-12-06)
+
+### ✨ New Features
+
+* update README with Telegram channel and add new patches ([e1f07ff](https://github.com/AWTMODS/AWT-Morphe/commit/e1f07ffac9888553763b25cb400011b44f43ee8c))
+
+### 🐛 Bug Fixes
+
+* **obsidian:** fix comment in JsAssetPatch ([b9e7014](https://github.com/AWTMODS/AWT-Morphe/commit/b9e70142e624a7ed41264204e3c3d44dea427f7c))
+* **obsidian:** fix JsAssetPatch and obsidian patches ([5dcb668](https://github.com/AWTMODS/AWT-Morphe/commit/5dcb668a0a34ef264f9c8211c2209206e364aedd))
+* **obsidian:** fix resourceFile call in JsAssetPatch ([6c39d24](https://github.com/AWTMODS/AWT-Morphe/commit/6c39d245b920c988dc902900d9a1496f68ae9e4c))
+
 ## [1.3.0-dev.5](https://github.com/AWTMODS/AWT-Morphe/compare/v1.3.0-dev.4...v1.3.0-dev.5) (2026-12-03)
 
 ### ✨ New Features

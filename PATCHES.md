@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.3.0-dev.5** (`dev`) · **13 patches** across **6 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.3.0-dev.6** (`dev`) · **18 patches** across **8 apps** · back to [README](README.md)
 
 ---
 
@@ -11,6 +11,17 @@
 | Patch | Details |
 |---|---|
 | **Spoof Premium License** | Forces AdGuard to use a fake paid license and nops anti-tamper logs. |
+
+---
+
+## BrainPal (com.brainrot.android)
+
+**Supported versions:** `25.0.714` `25.0.713`
+
+| Patch | Details |
+|---|---|
+| **Bypass Play license check** | Neutralises the PairIP license check that shows the "Get this app from Play" dialog on installs that did not come from the Play Store. |
+| **Unlock Pro** | Forces SubscriptionState.isPlusUser() to return true, which unlocks every subscription gate in the app: the reel/shorts lock engine, the Pro-only settings and the paywall screens. All Pro logic reads this one value, so a single method patch covers the whole feature set. |
 
 ---
 
@@ -32,6 +43,18 @@
 | Patch | Details |
 |---|---|
 | **Unlock Premium** | Forces isPro(), isProAvailable(), and the main license check to return true. |
+
+---
+
+## Obsidian (md.obsidian)
+
+**Supported versions:** `1.15.1`
+
+| Patch | Details |
+|---|---|
+| **Disable mobile feedback banner** | Hides the periodic mobile feedback banner that is shown above the editor. |
+| **Unlock Catalyst tier** | Reports a Catalyst VIP tier for the local account state so the Catalyst settings entry, insider/early-access toggle and upgrade prompts behave as licensed. |
+| **Unlock commercial license** | Skips the /subscription/business validation call and accepts any commercial license key entered in the account settings. |
 
 ---
 
