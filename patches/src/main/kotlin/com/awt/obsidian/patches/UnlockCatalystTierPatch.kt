@@ -4,6 +4,8 @@ import app.morphe.patcher.patch.patch
 import com.awt.obsidian.patches.Constants.APP_JS
 import com.awt.obsidian.patches.Constants.CATALYST_VIP_TIER
 import com.awt.obsidian.patches.Constants.COMPATIBILITY_OBSIDIAN
+// 👇 ADDED THIS IMPORT to resolve the reference
+import com.awt.obsidian.patches.patchJsAsset
 
 /**
  * Forces the account singleton (`be`, class `$P`) to report a Catalyst VIP tier.

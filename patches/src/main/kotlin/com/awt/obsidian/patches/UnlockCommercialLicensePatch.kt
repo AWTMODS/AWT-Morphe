@@ -3,6 +3,8 @@ package com.awt.obsidian.patches
 import app.morphe.patcher.patch.patch
 import com.awt.obsidian.patches.Constants.APP_JS
 import com.awt.obsidian.patches.Constants.COMPATIBILITY_OBSIDIAN
+// 👇 ADDED THIS IMPORT to resolve the reference
+import com.awt.obsidian.patches.patchJsAsset
 
 /**
  * Makes the commercial license key always validate.

@@ -1,6 +1,7 @@
 package com.awt.obsidian.patches
 
 import app.morphe.patcher.patch.resourceFile
+import java.io.File
 
 /**
  * A single literal replacement inside a JavaScript asset.
@@ -24,7 +25,7 @@ internal data class JsReplacement(
  * edited the same way `res/**` XML is.
  */
 internal fun patchJsAsset(path: String, replacements: List<JsReplacement>) {
-    val file = resourceFile(path, copy = false)
+    val file: File = resourceFile(path, copy = false)
     require(file.isFile) { "Asset not found in APK: $path" }
 
     val original = file.readText()
