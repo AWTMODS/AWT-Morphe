@@ -1,3 +1,9 @@
+## [1.3.0-dev.9](https://github.com/AWTMODS/AWT-Morphe/compare/v1.3.0-dev.8...v1.3.0-dev.9) (2026-12-18)
+
+### 🚀 Updated App Support
+
+* **brainpal:** add support for BrainPal 27.0.731 ([3cfb1c4](https://github.com/AWTMODS/AWT-Morphe/commit/3cfb1c4aca35ef5a659f3758d3f265a2fc8171dc))
+
 ## [1.3.0-dev.8](https://github.com/AWTMODS/AWT-Morphe/compare/v1.3.0-dev.7...v1.3.0-dev.8) (2026-12-18)
 
 ### 🐛 Bug Fixes

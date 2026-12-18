@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.3.0-dev.8** (`dev`) · **18 patches** across **8 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.3.0-dev.9** (`dev`) · **18 patches** across **8 apps** · back to [README](README.md)
 
 ---
 
@@ -16,7 +16,7 @@
 
 ## BrainPal (com.brainrot.android)
 
-**Supported versions:** `25.0.714` `25.0.713`
+**Supported versions:** `27.0.731` `25.0.714` `25.0.713`
 
 | Patch | Details |
 |---|---|
