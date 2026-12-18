@@ -1,6 +1,6 @@
-# 👋🧩 Morphe Patches template
+# 🧩 AWT Morphe Patches
 
-Template repository for Morphe Patches.
+Official Morphe patch bundle by **AWTMODS** for Android apps and universal utilities.
 
 ## ❓ About
 
@@ -49,4 +49,4 @@ See the [Morphe documentation](https://github.com/MorpheApp/morphe-documentation
 
 ## 📜 License
 
-UserXYZ Patches are licensed under the [GNU General Public License v3.0](LICENSE)
+AWT Morphe Patches are licensed under the [GNU General Public License v3.0](LICENSE).
