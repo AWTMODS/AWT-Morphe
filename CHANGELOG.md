@@ -1,3 +1,13 @@
+## [1.3.0-dev.8](https://github.com/AWTMODS/AWT-Morphe/compare/v1.3.0-dev.7...v1.3.0-dev.8) (2026-12-18)
+
+### 🐛 Bug Fixes
+
+* **deps:** revert semantic-release to 25.0.9 for gradle-semantic-release-plugin peer dep ([cdac806](https://github.com/AWTMODS/AWT-Morphe/commit/cdac806c83d416a7a87a9b77401e4f896ad9e38e))
+
+### 🚀 Updated App Support
+
+* **regain:** add support for Regain 79.3.2222 and update README ([08fa84c](https://github.com/AWTMODS/AWT-Morphe/commit/08fa84c7625b9a50dc9dda7b1004d19ec2ed8b78))
+
 ## [1.3.0-dev.7](https://github.com/AWTMODS/AWT-Morphe/compare/v1.3.0-dev.6...v1.3.0-dev.7) (2026-12-06)
 
 ### 🚀 Updated App Support
