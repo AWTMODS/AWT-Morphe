@@ -18,7 +18,4 @@ object Constants {
 
     const val SUBSCRIPTION_TIER_CLASS =
         "Lcom/getmimo/data/source/remote/iap/model/SubscriptionTier;"
-
-    const val SIGNATURE_SPOOF_CLASS =
-        "Lapp/morphe/extension/signature/SignatureSpoof;"
 }

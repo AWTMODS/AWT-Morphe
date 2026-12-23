@@ -7,7 +7,7 @@ import app.morphe.patcher.patch.Compatibility
 object Constants {
     val COMPATIBILITY_ADGUARD =
         Compatibility(
-            name = "AdGuard VPN",
+            name = "AdGuard",
             packageName = "com.adguard.android",
             apkFileType = ApkFileType.APK,
             appIconColor = 0x67C15E, // AdGuard Green
