@@ -1,3 +1,9 @@
+## [1.3.0-dev.10](https://github.com/AWTMODS/AWT-Morphe/compare/v1.3.0-dev.9...v1.3.0-dev.10) (2026-12-23)
+
+### 🐛 Bug Fixes
+
+* **mimo,adguard:** fix Mimo signature spoof VerifyError and AdGuard app name ([46f28d7](https://github.com/AWTMODS/AWT-Morphe/commit/46f28d77434f406088a1b5bd86817668d7c737c1))
+
 ## [1.3.0-dev.9](https://github.com/AWTMODS/AWT-Morphe/compare/v1.3.0-dev.8...v1.3.0-dev.9) (2026-12-18)
 
 ### 🚀 Updated App Support

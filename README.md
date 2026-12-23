@@ -23,11 +23,11 @@ Join our Telegram channel for updates: [t.me/awtpatches](https://t.me/awtpatches
 ## 🩹 Patches list
 
 <!-- PATCHES_START -->
-> **[v1.3.0-dev.9](https://github.com/AWTMODS/AWT-Morphe/releases/tag/v1.3.0-dev.9)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`dev`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**18 patches** across **8 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
+> **[v1.3.0-dev.10](https://github.com/AWTMODS/AWT-Morphe/releases/tag/v1.3.0-dev.10)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`dev`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**18 patches** across **8 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
 
 | # | App | Patches | Version | Package |
 |---|---|---|---|---|
-| 1 | [**AdGuard VPN**](PATCHES.md#adguard-vpn-comadguardandroid) | 1 | `4.16.1` | [`com.adguard.android`](https://play.google.com/store/apps/details?id=com.adguard.android) |
+| 1 | [**AdGuard**](PATCHES.md#adguard-comadguardandroid) | 1 | `4.16.1` | [`com.adguard.android`](https://play.google.com/store/apps/details?id=com.adguard.android) |
 | 2 | [**BrainPal**](PATCHES.md#brainpal-combrainrotandroid) | 2 | `27.0.731`, `25.0.714`, `25.0.713` | [`com.brainrot.android`](https://play.google.com/store/apps/details?id=com.brainrot.android) |
 | 3 | [**Mimo**](PATCHES.md#mimo-comgetmimo) | 2 | `9.39` | [`com.getmimo`](https://play.google.com/store/apps/details?id=com.getmimo) |
 | 4 | [**Motion Ninja**](PATCHES.md#motion-ninja-comaccarunitmotionvideoeditor) | 1 | `4.1.8` | [`com.accarunit.motionvideoeditor`](https://play.google.com/store/apps/details?id=com.accarunit.motionvideoeditor) |

@@ -1,10 +1,10 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.3.0-dev.9** (`dev`) · **18 patches** across **8 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.3.0-dev.10** (`dev`) · **18 patches** across **8 apps** · back to [README](README.md)
 
 ---
 
-## AdGuard VPN (com.adguard.android)
+## AdGuard (com.adguard.android)
 
 **Supported versions:** `4.16.1`
 
@@ -32,7 +32,7 @@
 | Patch | Details |
 |---|---|
 | **Force premium subscription tier** | Overwrites the SubscriptionTier parameter with the premium enum constant in the Mimo IAP-model constructor. |
-| **Signature spoof** | Redirects PackageManager.getPackageInfo(...) through the universal SignatureSpoof helper so the original release signing certificate is returned, bypassing license/signature checks. REQUIRES the universal 'Signature spoof' patch to be enabled as well. |
+| **Signature spoof** | Spoofs the original release signing certificate to bypass Mimo's license/signature checks. |
 
 ---
 
